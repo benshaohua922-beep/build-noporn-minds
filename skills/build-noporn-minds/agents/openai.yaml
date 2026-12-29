@@ -1,0 +1,4 @@
+interface:
+  display_name: "远离色情内容"
+  short_description: "按自己的意愿远离色情内容，练习暂停、守约和复盘，也可撰写公益文案"
+  default_prompt: "请用 $build-noporn-minds 带我做一分钟观照练习，帮我在想点开色情内容时停一停。"
