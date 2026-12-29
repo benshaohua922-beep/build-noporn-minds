@@ -91,3 +91,7 @@ cp -R skills/build-noporn-minds "$HOME/.agents/skills/"
 **输入**　给社区群写一句劝大家别转发色情视频的话，别说教。
 
 **示例输出**　群里有人要色情视频时，回一句“这个我就不传了”就好。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。
